@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Game 2</title>
+  <title>G0244: Room 13</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="game-container">
-    <canvas id="gameCanvas"></canvas>
+    <div class="crt-frame">
+      <canvas id="gameCanvas"></canvas>
+      <div class="scanlines" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+    </div>
   </main>
   <script src="game.js"></script>
 </body>
